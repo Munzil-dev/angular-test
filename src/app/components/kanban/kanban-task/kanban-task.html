@@ -1,0 +1,8 @@
+<p class="kanban-task__header">{{task?.title}}</p>
+<p class="kanban-task__description">
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti aspernatur iure ab minima quaerat obcaecati consequuntur excepturi ducimus veniam in! Earum, enim eligendi inventore aperiam consequatur facilis exercitationem fuga dignissimos?
+</p>
+<p class="kanban-task__owner">Мунзил А.</p>
+<button (click)="getInWork()">Взять в работу</button>
+<p class="kanban-task__date">{{ taskDate | date}}</p>
+<img src="{{imageName | imageUrl}}" />

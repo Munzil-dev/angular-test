@@ -1,0 +1,6 @@
+<div class="kanban-column__header">{{ status }}</div>
+<div class="kanban-column__task-list">
+    @for (item of store.tasks(); track $index) {
+        <app-kanban-task [task]="item"></app-kanban-task>
+    }
+</div>

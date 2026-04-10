@@ -1,0 +1,11 @@
+:host {
+    .kanban-column__header {
+        font-size: 24px;
+        text-align: center;
+        height: 50px;
+    }
+    .kanban-column__task-list {
+        width: 100%;
+        height: calc(100% - 50px);
+    }
+}

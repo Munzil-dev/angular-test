@@ -1,0 +1,10 @@
+<header>
+    @let isAuth = true;
+    @if(isAuth) {
+        <p>мы авторизованы</p>
+        <button (click)="openModalBox('login')">Войти</button>
+        <button (click)="openModalBox('registration')">Регистрация</button>
+    } @else {
+        <p>Мы гости</p>
+    }
+</header>
